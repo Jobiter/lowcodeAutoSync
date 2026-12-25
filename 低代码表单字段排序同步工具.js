@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         低代码表单字段排序同步工具
 // @namespace    https://raw.githubusercontent.com/Jobiter/lowcodeAutoSync/
-// @version      v1.1.1
+// @version      v1.1.2
 // @description  设计页同步排序+导出权限+查看页面；列表页跳转设计页；权限矩阵子表字段带前缀扁平展示
 // @author    BAY-TWO
 // @updateURL    https://raw.githubusercontent.com/Jobiter/lowcodeAutoSync/refs/heads/main/%E4%BD%8E%E4%BB%A3%E7%A0%81%E8%A1%A8%E5%8D%95%E5%AD%97%E6%AE%B5%E6%8E%92%E5%BA%8F%E5%90%8C%E6%AD%A5%E5%B7%A5%E5%85%B7.js
